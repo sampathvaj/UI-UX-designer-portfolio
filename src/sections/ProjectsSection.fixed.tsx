@@ -40,9 +40,9 @@ const PROJECTS: Project[] = [
     blurb:
       'Reworked the navigation and page flow so a first-time visitor gets what the product does within a few seconds, then built a type and spacing system reused across every page.',
     tools: ['Figma', 'Wireframing', 'Design System'],
-    hero: `${import.meta.env.BASE_URL}images/p1-a.png`,
-    detailA: `${import.meta.env.BASE_URL}images/p1-c.png`,
-    detailB: `${import.meta.env.BASE_URL}images/p1-b.png`,
+    hero: `images/p1-a.png`,
+    detailA: `images/p1-c.png`,
+    detailB: `images/p1-b.png`,
   },
   {
     number: '02',
@@ -54,9 +54,9 @@ const PROJECTS: Project[] = [
     blurb:
       'A self-hosted AI product with a lot of technical surface area. Built a reusable Auto Layout component library so it stayed approachable and easy to extend as features grew.',
     tools: ['Figma', 'Auto Layout', 'Prototyping'],
-    hero: `${import.meta.env.BASE_URL}images/p2-a.png`,
-    detailA: `${import.meta.env.BASE_URL}images/p2-c.png`,
-    detailB: `${import.meta.env.BASE_URL}images/p2-b.png`,
+    hero: `images/p2-a.png`,
+    detailA: `images/p2-c.png`,
+    detailB: `images/p2-b.png`,
   },
   {
     number: '03',
@@ -68,9 +68,9 @@ const PROJECTS: Project[] = [
     blurb:
       'A marketing site built around one idea: hold the branding together at every screen size. Layout, type, and spacing all set to survive the drop from desktop to phone.',
     tools: ['Figma', 'Responsive', 'Branding'],
-    hero: `${import.meta.env.BASE_URL}images/p3-c.png`,
-    detailA: `${import.meta.env.BASE_URL}images/p3-a.png`,
-    detailB: `${import.meta.env.BASE_URL}images/p3-b.png`,
+    hero: `images/p3-c.png`,
+    detailA: `images/p3-a.png`,
+    detailB: `images/p3-b.png`,
   },
 ];
 
