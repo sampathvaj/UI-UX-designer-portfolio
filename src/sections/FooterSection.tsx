@@ -5,7 +5,7 @@ const EMAIL = 'vallampatisampath@gmail.com';
 const PHONE_DISPLAY = '+91 70933 66558';
 const PHONE_HREF = '+917093366558';
 const LINKEDIN = 'https://www.linkedin.com/in/sampath-kumar-vallampati-1a5b99325/';
-const RESUME = '/Vallampati_Sampath_Kumar_Resume.pdf';
+const RESUME = `${import.meta.env.BASE_URL}Vallampati_Sampath_Kumar_Resume.pdf`;
 
 const CARDS = [
   { Icon: Mail, label: 'Email', value: EMAIL, href: `mailto:${EMAIL}`, external: false, download: false },

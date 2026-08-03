@@ -129,7 +129,7 @@ export default function AboutSection() {
               <div className="relative overflow-hidden rounded-[30px] border border-[#D7E2EA]/16 bg-gradient-to-b from-[#D7E2EA]/[0.07] to-[#D7E2EA]/[0.01] px-6 pt-6">
                 <Float duration={7}>
                   <img
-                    src="/images/portrait-wave.png"
+                    src={`${import.meta.env.BASE_URL}images/portrait-wave.png`}
                     alt=""
                     aria-hidden="true"
                     className="w-full select-none"

@@ -148,7 +148,7 @@ export default function ExperienceSection() {
               <FadeIn delay={0.2} y={30} x={40} duration={0.9}>
                 <Float duration={7}>
                   <img
-                    src="/images/cartoon-desk.png"
+                    src={`${import.meta.env.BASE_URL}images/cartoon-desk.png`}
                     alt=""
                     aria-hidden="true"
                     className="w-full select-none"

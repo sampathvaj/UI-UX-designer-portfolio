@@ -147,14 +147,14 @@ export default function HeroSection() {
               onMouseEnter={handleMouseEnter}
             >
               <img
-                src="/images/wave-body.png"
+                src={`${import.meta.env.BASE_URL}images/wave-body.png`}
                 alt="Sampath Kumar"
                 className="absolute inset-0 h-full w-full select-none object-contain object-bottom"
                 draggable={false}
               />
               <img
                 key={armKey}
-                src="/images/wave-arm.png"
+                src={`${import.meta.env.BASE_URL}images/wave-arm.png`}
                 alt=""
                 aria-hidden="true"
                 className={`wave-hand ${wavePhase} absolute inset-0 h-full w-full select-none object-contain object-bottom`}
